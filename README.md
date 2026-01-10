@@ -3,6 +3,11 @@
 
 The objective of this project is to analyze coffee shop retail sales data to derive actionable insights that help improve business performance, customer experience, and revenue.
 
+<p align="center">
+  <img src="Images/dashboard.png" width="600">
+</p>
+<!-- ![Dashboard Preview](Images/dashboard.png) -->
+
 ## Dataset Overview
 
 - The analysis is based on transactional sales data and covers:
@@ -96,8 +101,6 @@ The objective of this project is to analyze coffee shop retail sales data to der
 - Charts and Dashboards
 
 - Slicers for interactive analysis
-
-![Dashboard Preview](Images/dashboard.png)
 
 
 ## Key Insights
