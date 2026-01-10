@@ -17,9 +17,6 @@ The objective of this project is to analyze coffee shop retail sales data to der
 
 - Time-based trends (day and hour)
 
-![Dashboard Preview](Images/dashboard.png)
-
-
 
 ## Key Business Questions Answered
 ### 1. Sales by Day and Hour
@@ -99,6 +96,9 @@ The objective of this project is to analyze coffee shop retail sales data to der
 - Charts and Dashboards
 
 - Slicers for interactive analysis
+
+![Dashboard Preview](Images/dashboard.png)
+
 
 ## Key Insights
 
