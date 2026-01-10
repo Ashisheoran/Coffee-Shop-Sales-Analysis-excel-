@@ -17,7 +17,8 @@ The objective of this project is to analyze coffee shop retail sales data to der
 
 - Time-based trends (day and hour)
 
-  ![image](https://github.com/Ashisheoran/Coffee-Shop-Sales-Analysis-excel-/tree/main/Images)
+![Dashboard Preview](Images/dashboard.png)
+
 
 
 ## Key Business Questions Answered
